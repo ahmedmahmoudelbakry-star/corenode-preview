@@ -198,7 +198,7 @@
         field('الوصف (السطر اللي تحت الاسم)', input('f_sub', it.sub)) +
         '<div class="adm-row">' +
           field('لون الكارت', select('f_v', [['navy', 'كحلي'], ['teal', 'تيل'], ['deep', 'كحلي غامق']], it.v || 'navy')) +
-          '<div class="adm-field"><label>الصورة</label><input id="f_img" type="file" accept="image/*"><div class="hint">اختياري — بتتصغّر تلقائيًا.</div><div id="f_imgWrap"></div></div>' +
+          '<div class="adm-field"><label>الصورة</label><label class="adm-file">اختار صورة من جهازك<input id="f_img" type="file" accept="image/*"></label><div class="hint">اختياري — بتتصغّر تلقائيًا.</div><div id="f_imgWrap"></div></div>' +
         '</div>' +
         '<label class="adm-check"><input type="checkbox" id="f_sample"' + (it.sample === false ? '' : ' checked') + '> نموذج توضيحي (يظهر عليه شارة «عينة»)</label>' +
         '<div class="adm-note">لو الصورة موجودة، الكارت بيستخدمها خلفية والكلمة المائية بتتشال.</div>';
