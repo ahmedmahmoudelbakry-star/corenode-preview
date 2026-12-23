@@ -2,8 +2,14 @@
   var body = document.body;
   var btn = document.getElementById('menuBtn');
   var drawer = document.getElementById('drawer');
-  function close() { body.classList.remove('nav-open'); }
-  if (btn) btn.addEventListener('click', function () { body.classList.toggle('nav-open'); });
+  function close() {
+    body.classList.remove('nav-open');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+  if (btn) btn.addEventListener('click', function () {
+    var open = body.classList.toggle('nav-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
   if (drawer) drawer.querySelectorAll('[data-close], a').forEach(function (el) { el.addEventListener('click', close); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
 
