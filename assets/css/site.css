@@ -330,3 +330,12 @@ body.nav-open .drawer{display:block}
 /* key policy block */
 .policy-key{border-color:rgba(35,138,138,.32);background:rgba(35,138,138,.055);margin-bottom:12px}
 .policy-key h3{color:var(--teal)}
+
+/* card with image (مشاريع بلوحة الإدارة) */
+.card.has-img{background-size:cover;background-position:center;background-color:var(--navy-card)}
+.card.has-img::after{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(to top,rgba(9,22,32,.94) 0%,rgba(9,22,32,.72) 42%,rgba(9,22,32,.26) 100%)}
+.card.has-img .card-chip,.card.has-img .card-foot,.card.has-img .card-tag{position:relative;z-index:1}
+.card.has-img .card-mark{display:none}
+.card.has-img .card-sub{color:rgba(255,255,255,.86)}
+.no-samples .sec-note{display:none}
