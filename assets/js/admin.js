@@ -202,7 +202,7 @@
         '</div>' +
         '<label class="adm-check"><input type="checkbox" id="f_sample"' + (it.sample === false ? '' : ' checked') + '> نموذج توضيحي (يظهر عليه شارة «عينة»)</label>' +
         '<div class="adm-note">لو الصورة موجودة، الكارت بيستخدمها خلفية والكلمة المائية بتتشال.</div>';
-      if (it.img) $('#f_imgWrap').innerHTML = '<img class="adm-thumb" src="' + esc(it.img) + '" alt=""><button class="adm-btn ghost dark" id="f_imgDel" type="button" style="margin-top:6px">شيل الصورة</button>';
+      if (it.img) $('#f_imgWrap').innerHTML = '<img class="adm-thumb" src="' + esc(it.img) + '" alt=""><button class="adm-btn ghost dark" id="f_imgDel" type="button" class="adm-mt">شيل الصورة</button>';
       var delBtn = $('#f_imgDel');
       if (delBtn) delBtn.addEventListener('click', function () { it.img = ''; $('#f_imgWrap').innerHTML = ''; });
       var file = $('#f_img');
@@ -237,7 +237,7 @@
         '</div>' +
         field('السطر التعريفي (بيظهر لو مش مميزة)', input('f_tag', it.tag)) +
         '<label class="adm-check"><input type="checkbox" id="f_featured"' + (it.featured ? ' checked' : '') + '> الباقة المميزة (الكارت الكحلي)</label>' +
-        field('محتويات الباقة', '<div id="groupsWrap" class="adm-groups"></div><button class="adm-btn ghost dark" type="button" id="addGroup" style="margin-top:8px">+ مجموعة محتوى</button>') +
+        field('محتويات الباقة', '<div id="groupsWrap" class="adm-groups"></div><button class="adm-btn ghost dark" type="button" id="addGroup" class="adm-mt">+ مجموعة محتوى</button>') +
         field('الهدايا المجانية (سطر لكل هدية)', textarea('f_gifts', (it.gifts || []).join('\n'), 4));
       state._groups = JSON.parse(JSON.stringify(it.groups || []));
       drawGroups();

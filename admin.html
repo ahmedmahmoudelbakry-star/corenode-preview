@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>لوحة إدارة CORENODE</title>
@@ -27,10 +28,11 @@
     <p>اللوحة بتشتغل بتوكن GitHub بتاعك. التوكن بيتخزن في المتصفح ده بس، ومش بيتبعت لأي حد تاني.</p>
     <ol class="adm-steps">
       <li>افتح <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">صفحة إنشاء التوكن على GitHub</a> (Settings → Developer settings → Personal access tokens → Fine-grained)</li>
-      <li>Token name: <b>corenode dashboard</b> — Expiration: <b>90 يوم</b> أو أكتر</li>
+      <li>Token name: <b>corenode dashboard</b> — Expiration: <b>7 أيام</b> (أقصر مدة تكفي)</li>
       <li>Repository access: <b>Only select repositories</b> → اختار <b>corenode-preview</b></li>
       <li>Permissions → <b>Contents: Read and write</b> (وخلّي الباقي No access)</li>
       <li>اضغط <b>Generate token</b>، انسخه، والصقه هنا</li>
+      <li>بعد ما تخلص شغل، ارجع لنفس الصفحة واضغط <b>Revoke</b> على التوكن</li>
     </ol>
     <input id="tok" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false" dir="ltr">
     <button class="adm-btn primary" id="login">دخول</button>
