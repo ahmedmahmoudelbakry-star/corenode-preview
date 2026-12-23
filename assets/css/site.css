@@ -326,3 +326,7 @@ body.nav-open .drawer{display:block}
 .footer-nav a{padding:9px 6px}
 .footer-legal a{padding:11px 6px}
 .policy a{display:inline-block;padding:7px 3px;margin:-7px 0}
+
+/* key policy block */
+.policy-key{border-color:rgba(35,138,138,.32);background:rgba(35,138,138,.055);margin-bottom:12px}
+.policy-key h3{color:var(--teal)}
